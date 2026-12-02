@@ -1,0 +1,61 @@
+{
+    "accuracy": 0.5803989165230239,
+    "balanced_accuracy": 0.41833565894152597,
+    "macro_f1": 0.35786086360673813,
+    "features": [
+        "day_of_week",
+        "speed_limit",
+        "road_type",
+        "weather_conditions",
+        "light_conditions",
+        "road_surface_conditions",
+        "urban_or_rural_area",
+        "junction_detail",
+        "hour",
+        "month",
+        "is_weekend",
+        "is_rush_hour",
+        "is_night"
+    ],
+    "total_records": 101525,
+    "train_size": 81220,
+    "test_size": 20305,
+    "n_estimators": 100,
+    "classes": [
+        "Fatal",
+        "Serious",
+        "Slight"
+    ],
+    "feature_importances": {
+        "day_of_week": 0.10921418302917772,
+        "speed_limit": 0.14603194917740933,
+        "road_type": 0.058338161382250855,
+        "weather_conditions": 0.05081542024989192,
+        "light_conditions": 0.05596447357249318,
+        "road_surface_conditions": 0.040857866617806486,
+        "urban_or_rural_area": 0.07771093661913349,
+        "junction_detail": 0.08224949817767127,
+        "hour": 0.15315867345051215,
+        "month": 0.15882962888441032,
+        "is_weekend": 0.026194712609842158,
+        "is_rush_hour": 0.023689365538412218,
+        "is_night": 0.016945130690988935
+    },
+    "confusion_matrix": [
+        [
+            87,
+            96,
+            108
+        ],
+        [
+            712,
+            1328,
+            2998
+        ],
+        [
+            1337,
+            3269,
+            10370
+        ]
+    ]
+}
